@@ -48,12 +48,13 @@ Open a file → pick a variable → scrub through time → click points → expo
 ## 🚀 Quick start
 
 ```bash
-# 1. get the code
-git clone https://github.com/YOUR-USER/PyNcview.git
-cd PyNcview
-
+# 1. Download into your terminal usng
+wget https://raw.githubusercontent.com/goikelem/Automation-Utility-Scripts/main/PyNcview.py
+or 
+curl -LO https://raw.githubusercontent.com/goikelem/Automation-Utility-Scripts/main/PyNcview.py
 # 2. install
-pip install -r requirements.txt
+wget https://raw.githubusercontent.com/goikelem/Automation-Utility-Scripts/main/requirements_for_PyNcview.txt
+pip install -r requirements_for_PyNcview.txt
 
 # 3. run
 python PyNcview.py path/to/GFS_20261029_00.nc
