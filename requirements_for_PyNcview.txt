@@ -1,0 +1,10 @@
+numpy
+xarray
+matplotlib
+PySide6
+netCDF4
+# optional
+# dask
+# cfgrib
+# zarr
+# geopandas
