@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌍 PyNcview Pro
+# 🌍 PyNcview
 
 ### Quick-look viewer for NetCDF, GRIB and Zarr weather & climate data
 
