@@ -204,11 +204,6 @@ Restart your terminal if necessary.
 
 ### Step 3: Install PyNcview
 
-```bash
-pipx install \
-'https://github.com/goikelem/Automation-Utility-Scripts/archive/refs/heads/main.zip'
-```
-
 Alternatively, install directly from Git:
 
 ```bash
