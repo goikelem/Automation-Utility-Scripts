@@ -4,33 +4,32 @@ requires = ["setuptools>=75.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pyncview"
-version = "2.0.0"
-description = "PyNcview Pro: Advanced interactive NetCDF, GRIB, and climate data visualization toolkit"
+name = "automation-utility-scripts"
+version = "1.0.0"
+description = "WRF automation utilities and interactive NetCDF, GRIB and Zarr viewer"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
 authors = [
     { name = "Goitom Kelem" }
 ]
 keywords = [
+    "WRF",
     "NetCDF",
     "GRIB",
-    "Climate",
-    "Weather",
-    "Meteorology",
-    "Visualization",
-    "PySide6",
-    "xarray",
-    "Dask",
-    "Zarr"
+    "Zarr",
+    "weather",
+    "climate",
+    "meteorology",
+    "numerical-weather-prediction",
+    "data-visualization"
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Environment :: X11 Applications :: Qt",
     "Intended Audience :: Science/Research",
-    "Operating System :: POSIX :: Linux",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -42,72 +41,49 @@ classifiers = [
 
 dependencies = [
     "numpy>=2.0",
-    "pandas>=2.2",
-    "scipy>=1.14",
+    "xarray>=2024.10",
     "matplotlib>=3.9",
     "PySide6>=6.8",
-
-    # NetCDF and scientific data
-    "xarray>=2024.10",
     "netCDF4>=1.7",
     "h5netcdf>=1.3",
-    "h5py>=3.11",
-    "cftime>=1.6",
-
-    # GRIB and meteorological data
-    "cfgrib>=0.9.15",
+    "scipy>=1.14",
+    "cfgrib>=0.9.14",
     "eccodes>=2.38",
-
-    # Parallel and optimized computation
+    "zarr>=2.18",
     "dask[array]>=2024.10",
     "bottleneck>=1.4",
-
-    # Zarr storage
-    "zarr>=2.18",
-
-    # File and data utilities
-    "packaging>=24.0",
-    "tqdm>=4.66"
+    "cftime>=1.6"
 ]
 
 [project.optional-dependencies]
 gis = [
     "geopandas>=1.0",
     "shapely>=2.0",
-    "cartopy>=0.24",
     "pyproj>=3.7",
-    "rasterio>=1.4"
-]
-
-interactive = [
-    "ipython>=8.0",
-    "jupyterlab>=4.0"
+    "pyogrio>=0.10"
 ]
 
 all = [
     "geopandas>=1.0",
     "shapely>=2.0",
-    "cartopy>=0.24",
     "pyproj>=3.7",
-    "rasterio>=1.4",
-    "ipython>=8.0",
-    "jupyterlab>=4.0"
+    "pyogrio>=0.10"
 ]
+
+[project.scripts]
+pyncview = "PyNcview:main"
 
 [project.urls]
 Homepage = "https://github.com/goikelem/Automation-Utility-Scripts"
 Repository = "https://github.com/goikelem/Automation-Utility-Scripts"
 Issues = "https://github.com/goikelem/Automation-Utility-Scripts/issues"
 
-[project.scripts]
-pyncview = "pyncview_pro_multi_point_fixed:main"
-
 [tool.setuptools]
-py-modules = [
-    "pyncview_pro",
-    "pyncview_pro_multi_point",
-    "pyncview_pro_multi_point_fixed"
-]
+py-modules = ["PyNcview"]
+include-package-data = true
 
-[tool.setuptools.packages.find]
-where = ["."]
+[tool.setuptools.package-data]
+"*" = ["*.sh", "*.md", "*.html", "*.txt"]
+
+[tool.pip]
+disable-pip-version-check = false
