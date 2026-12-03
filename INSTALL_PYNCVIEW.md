@@ -1,5 +1,5 @@
 
-# PyNcview Pro
+# PyNcview 
 
 ### Advanced NetCDF, GRIB, and Climate Data Visualization for Linux
 
